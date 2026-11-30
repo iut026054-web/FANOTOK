@@ -1,0 +1,6 @@
+{
+  "name": "FANOTOK",
+  "description": "Short-video social media platform for creating, discovering, sharing, reposting, and messaging.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": []
+}
